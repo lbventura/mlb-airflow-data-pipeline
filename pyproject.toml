@@ -12,7 +12,7 @@ dependencies = [
     "pandas==3.1.2",
     "pytest==9.2.0",
     "MLB-StatsAPI==1.9.0",
-    "apache-airflow==3.4.0",
+    "apache-airflow==3.4.1",
     "structlog>=26.1.0",
 ]
 
